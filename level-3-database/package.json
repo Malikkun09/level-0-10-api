@@ -1,0 +1,13 @@
+{
+  "name": "level-3-database",
+  "version": "1.0.0",
+  "description": "Level 3: Database Integration dengan SQLite",
+  "scripts": {
+    "start": "node server.js",
+    "db:init": "node database/init.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "better-sqlite3": "^9.2.2"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "level-1-hello-world",
+  "version": "1.0.0",
+  "description": "Level 1: Hello World API",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

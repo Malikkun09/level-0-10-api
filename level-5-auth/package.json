@@ -1,0 +1,14 @@
+{
+  "name": "level-5-auth",
+  "version": "1.0.0",
+  "description": "Level 5: JWT Authentication & Authorization",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "better-sqlite3": "^9.2.2",
+    "jsonwebtoken": "^9.0.2",
+    "bcryptjs": "^2.4.3"
+  }
+}

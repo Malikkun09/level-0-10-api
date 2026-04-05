@@ -1,0 +1,29 @@
+{
+  "name": "level-10-production",
+  "version": "1.0.0",
+  "description": "Level 10: Production Ready - Docker, Kubernetes, CI/CD, Cloud Deployment",
+  "scripts": {
+    "start": "node src/server.js",
+    "start:prod": "node src/server.js",
+    "test": "jest --coverage"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "better-sqlite3": "^9.2.2",
+    "jsonwebtoken": "^9.0.2",
+    "bcryptjs": "^2.4.3",
+    "express-validator": "^7.0.1",
+    "helmet": "^7.1.0",
+    "cors": "^2.8.5",
+    "express-rate-limit": "^7.1.5",
+    "swagger-ui-express": "^5.0.0",
+    "swagger-jsdoc": "^6.2.8",
+    "morgan": "^1.10.0",
+    "compression": "^1.7.4"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^6.3.3"
+  },
+  "engines": { "node": ">=18.0.0" }
+}

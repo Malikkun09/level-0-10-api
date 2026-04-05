@@ -1,0 +1,15 @@
+{
+  "name": "level-6-validation",
+  "version": "1.0.0",
+  "description": "Level 6: Validation & Error Handling",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "better-sqlite3": "^9.2.2",
+    "jsonwebtoken": "^9.0.2",
+    "bcryptjs": "^2.4.3",
+    "express-validator": "^7.0.1"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "level-4-architecture",
+  "version": "1.0.0",
+  "description": "Level 4: Clean Architecture (Controllers, Services, Models)",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "better-sqlite3": "^9.2.2"
+  }
+}

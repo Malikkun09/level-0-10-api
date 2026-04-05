@@ -1,0 +1,11 @@
+{
+  "name": "level-2-crud-basic",
+  "version": "1.0.0",
+  "description": "Level 2: CRUD Basic dengan in-memory data",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
